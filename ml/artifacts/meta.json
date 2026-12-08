@@ -1,0 +1,57 @@
+{
+  "country": "Telvara",
+  "capital": "Veramid",
+  "regions": [
+    "Norvel",
+    "Santhara",
+    "Pruvan",
+    "Mirenkov",
+    "Veramid"
+  ],
+  "bbox": {
+    "lat_min": -5.485,
+    "lat_max": -5.238,
+    "lng_min": 90.588,
+    "lng_max": 90.972
+  },
+  "center": {
+    "lat": -5.362,
+    "lng": 90.78
+  },
+  "cell_count": 1329,
+  "congestion": {
+    "free": {
+      "max": 0.05,
+      "label": "Free flowing",
+      "color": "#22c55e"
+    },
+    "light": {
+      "max": 0.15,
+      "label": "Light traffic",
+      "color": "#86efac"
+    },
+    "moderate": {
+      "max": 0.3,
+      "label": "Moderate",
+      "color": "#fbbf24"
+    },
+    "heavy": {
+      "max": 0.55,
+      "label": "Heavy traffic",
+      "color": "#f97316"
+    },
+    "very_heavy": {
+      "max": 0.8,
+      "label": "Very heavy",
+      "color": "#ef4444"
+    },
+    "severe": {
+      "max": 1.0,
+      "label": "Severely congested",
+      "color": "#991b1b"
+    }
+  },
+  "val_rmse": "0.056083",
+  "val_mae": "0.029469",
+  "baseline_rmse": "0.104662"
+}

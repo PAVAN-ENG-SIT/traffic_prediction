@@ -1,0 +1,17 @@
+ml/data/training.csv
+ml/artifacts/*.npy
+node_modules/
+.next/
+__pycache__/
+*.pyc
+*.egg-info/
+.env.local
+.env
+dist/
+.DS_Store
+.venv
+# Git LFS for large artifacts
+# git lfs track "artifacts/*.npy"
+*.tsbuildinfo
+web/out/
+web/.vercel/
